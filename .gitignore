@@ -28,6 +28,7 @@ lerna-debug.log*
 .settings/
 *.sublime-workspace
 .cursorrules
+db.sqlite
 
 # IDE - VSCode
 .vscode/*

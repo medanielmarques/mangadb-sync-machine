@@ -11,7 +11,11 @@
     "dev": "nest start --watch",
     "start:prod": "node dist/main",
     "format": "prettier --write \"src/**/*.ts\"",
-    "sync": "npx tsx src/scripts/sync.ts"
+    "sync": "npx tsx src/scripts/sync.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio --port 7001"
   },
   "dependencies": {
     "@libsql/client": "^0.15.8",
